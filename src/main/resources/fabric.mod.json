@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "blockrestrictor",
+	"version": "${version}",
+	"name": "Blockrestrictor",
+	"description": "Erlaubt das Abbauen nur für ausgewählte Block-Listen.",
+	"authors": [
+		"xandarhd",
+		"OpenAI"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/blockrestrictor/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"de.xandarhd.Blockrestrictor"
+		],
+		"client": [
+			"de.xandarhd.BlockrestrictorClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
